@@ -41,7 +41,7 @@ The [verification notes](verification/README.md) describe the matrix identities 
 
 ## Scope
 
-The channel uses are independent, the receiver holds the success flag, and all trials count toward the rate. The Shannon-rate result allows unrestricted ideal joint encoding and recovery. The Gaussian term is an achievability result. Optimality at that order and the cost of implementing the filters remain open.
+The channel uses are independent, the receiver holds the success flag, and all trials count toward the rate. The Shannon-rate result allows unrestricted ideal joint encoding and recovery. The achievable Gaussian term has [bounded backoff](science/bounded-backoff.md). Optimality at that order and the cost of implementing the filters remain open.
 
 ## Purpose and contact
 

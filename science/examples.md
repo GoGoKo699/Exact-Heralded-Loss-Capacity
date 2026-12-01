@@ -26,7 +26,7 @@ where $`J_4`$ is the all-ones matrix. For $`G_1`$, each diagonal entry counts th
 X=\tfrac14 P+\tfrac16(I-P)
 ```
 
-lies below both blocks. The [exact Gram filter](channel.md#exact-decoder-for-a-fixed-loss-count) therefore accepts with conditional probability $`\operatorname{Tr}X=3/4`$. This is optimal for this encoder and count. For any feasible $`X`$, the inequality $`X\preceq G_0`$ bounds its trace on $`P`$ by $`1/4`$, while $`X\preceq G_1`$ bounds its trace on $`I-P`$ by $`3/6`$.
+lies below both blocks. The [exact Gram filter](channel.md#exact-decoder-for-a-fixed-loss-count) therefore accepts with conditional probability $`\mathrm{Tr}X=3/4`$. This is optimal for this encoder and count. For any feasible $`X`$, the inequality $`X\preceq G_0`$ bounds its trace on $`P`$ by $`1/4`$, while $`X\preceq G_1`$ bounds its trace on $`I-P`$ by $`3/6`$.
 
 ## All counts
 

@@ -2,7 +2,7 @@
 
 Alice encodes an unknown state in a logical space of dimension $`K`$ into $`n`$ carriers. The state can be entangled with a reference that neither Alice nor Bob can access. The carriers are either bosonic modes subject to independent vacuum pure loss or qubits subject to independent zero-temperature amplitude damping. Every carrier has the same transmissivity $`\eta`$. Each counts as one channel use, regardless of whether the receiver accepts. The environment is inaccessible. There is no preshared entanglement, feedback, or other channel assistance.
 
-For bosonic modes, the code has exactly $`w=\lfloor nE\rfloor`$ input photons for a fixed budget $`E>0`$. Every input, including every superposition in the code, therefore obeys the hard total photon bound $`nE`$. For qubits the code has Hamming weight $`w`$, which is a free code-design parameter. The encoders are isometries into these fixed-excitation sectors. Bob may act jointly on the received carriers.
+For bosonic modes, the code has exactly $`w=\lfloor nE\rfloor`$ input photons for a fixed budget $`E\gt 0`$. Every input, including every superposition in the code, therefore obeys the hard total photon bound $`nE`$. For qubits the code has Hamming weight $`w`$, which is a free code-design parameter. The encoders are isometries into these fixed-excitation sectors. Bob may act jointly on the received carriers.
 
 Bob's decoder is an instrument with a quantum output and a classical accept or reject flag. Its accepted operation $`\mathcal R_{\rm acc}`$ must satisfy
 
@@ -43,7 +43,7 @@ J_k|\mathbf u\rangle
  |\mathbf t\rangle_B|\mathbf s\rangle_F.
 ```
 
-For each input basis vector, the squares sum to one by the binomial theorem. Distinct input vectors have disjoint supports in the joint basis. Thus $`J_k^\dagger J_k=I`$ and the conditional channel at loss count $`k`$ is $`\rho\mapsto\operatorname{Tr}_F(J_k\rho J_k^\dagger)`$. Both this channel and the decoder described below are independent of $`\eta`$.
+For each input basis vector, the squares sum to one by the binomial theorem. Distinct input vectors have disjoint supports in the joint basis. Thus $`J_k^\dagger J_k=I`$ and the conditional channel at loss count $`k`$ is $`\rho\mapsto\mathrm{Tr}_F(J_k\rho J_k^\dagger)`$. Both this channel and the decoder described below are independent of $`\eta`$.
 
 ## Exact decoder for a fixed loss count
 
@@ -62,7 +62,7 @@ More precisely, a positive operator $`X`$ on $`F_k`$ is feasible if and only if
 I_K\otimes X\preceq T_k^\dagger T_k.
 ```
 
-The contraction $`(I_K\otimes\sqrt X)T_k^+`$ gives acceptance $`\operatorname{Tr}X`$. The inequality implies that $`I_K\otimes\sqrt X`$ vanishes on the kernel of $`T_k`$, so the filter has the required action even for singular $`T_k`$. For necessity, write the accepted recovery in Kraus form. The accepted logical Choi matrix has rank one whenever its probability is positive. Each composite of a recovery Kraus operator and a conditional loss Kraus operator must therefore be a scalar multiple of the logical identity. Stacking the recovery Kraus operators gives a contraction, and the Gram matrix of the scalar multiples is $`X`$. This proves the inequality and identifies its trace with the probability. The criterion is a form of [probabilistic quantum error correction](https://arxiv.org/abs/2206.05232) used previously for [covariant erasure recovery](https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/main/science/exact_recovery.md).
+The contraction $`(I_K\otimes\sqrt X)T_k^+`$ gives acceptance $`\mathrm{Tr}X`$. The inequality implies that $`I_K\otimes\sqrt X`$ vanishes on the kernel of $`T_k`$, so the filter has the required action even for singular $`T_k`$. For necessity, write the accepted recovery in Kraus form. The accepted logical Choi matrix has rank one whenever its probability is positive. Each composite of a recovery Kraus operator and a conditional loss Kraus operator must therefore be a scalar multiple of the logical identity. Stacking the recovery Kraus operators gives a contraction, and the Gram matrix of the scalar multiples is $`X`$. This proves the inequality and identifies its trace with the probability. The criterion is a form of [probabilistic quantum error correction](https://arxiv.org/abs/2206.05232) used previously for [covariant erasure recovery](https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/main/science/exact_recovery.md).
 
 A code can choose an exact filter at each count and reject all other counts. Its total acceptance is $`\sum_k\pi_k p_k`$, where $`p_k`$ is the conditional acceptance. Even if a receiver starts with a single operation acting across all counts, exactness implies that each count's accepted channel is a nonnegative multiple of the identity. Their positive Choi matrices add to a rank-one matrix. This permits optimizing or analyzing each count independently for a fixed encoder.
 

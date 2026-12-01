@@ -38,7 +38,7 @@ For qubits $`r_1=\binom{n-k}{w-k}`$ and $`r_2=K\binom{n-w+k}{k}`$ by counting di
 =[z^{w-k}](1-z)^{-n-k}=\binom{n+w-1}{w-k}.
 ```
 
-The same coefficient extraction with $`T`$ fixed gives $`r_2=K\binom{n+w-1}{k}`$. Taking traces and using $`\operatorname{Tr}(J^\dagger J)=DB`$ now gives
+The same coefficient extraction with $`T`$ fixed gives $`r_2=K\binom{n+w-1}{k}`$. Taking traces and using $`\mathrm{Tr}(J^\dagger J)=DB`$ now gives
 
 ```math
 e r_1=D B,
@@ -144,7 +144,7 @@ Let $`H=G^\dagger G/D`$. The Gaussian matrix has full column rank almost surely.
 M_k(Q)=D^{-1/2}M_k(G)\big(H^{-1/2}\otimes I_{\mathcal S}\big).
 ```
 
-For a set of accepted counts, include $`k=0`$ in the Gram check. At $`k=0`$, the Gram matrix is $`G^\dagger G`$ and $`r_1=D`$. Suppose all checked sectors satisfy $`\|M_k(G)^\dagger M_k(G)-r_1 I\|\le \delta r_1`$ for some $`0<\delta<1`$. The $`k=0`$ check gives $`H\le(1+\delta)I`$, and the lower Gram bound for each other sector survives whitening:
+For a set of accepted counts, include $`k=0`$ in the Gram check. At $`k=0`$, the Gram matrix is $`G^\dagger G`$ and $`r_1=D`$. Suppose all checked sectors satisfy $`\|M_k(G)^\dagger M_k(G)-r_1 I\|\le \delta r_1`$ for some $`0\lt \delta\lt 1`$. The $`k=0`$ check gives $`H\le(1+\delta)I`$, and the lower Gram bound for each other sector survives whitening:
 
 ```math
 \sigma_{\min}\big(M_k(Q)\big)^2
@@ -161,4 +161,4 @@ The probability that any check fails is at most
 
 by Markov's inequality and a union bound. For example, if all checked counts have $`r_2/r_1\le n^{-12}`$ and $`B/r_1\le n^{-6}`$, then $`\delta=n^{-2}`$ makes this probability $`O(n^{-2})`$ under the fixed total cap. The simultaneous event yields a single encoder for every accepted count.
 
-For a sector with $`\sigma=\sigma_{\min}(M_k(Q))>0`$, the success Kraus operator is $`F_k=\sigma M_k(Q)^+`$, where $`+`$ denotes the Moore–Penrose inverse. It has norm one and $`F_k M_k(Q)=\sigma I`$. The output has a logical register and a register labelled by $`S`$. Once that second register is discarded, each loss pattern contributes $`\sigma^2`$ times the logical identity channel, with the same channel attenuation factor for all patterns of count $`k`$. The identity $`e r_1/D=B`$ therefore makes the fraction of that sector retained by the filter at least $`(1-\delta)/(1+\delta)`$.
+For a sector with $`\sigma=\sigma_{\min}(M_k(Q))\gt 0`$, the success Kraus operator is $`F_k=\sigma M_k(Q)^+`$, where $`+`$ denotes the Moore–Penrose inverse. It has norm one and $`F_k M_k(Q)=\sigma I`$. The output has a logical register and a register labelled by $`S`$. Once that second register is discarded, each loss pattern contributes $`\sigma^2`$ times the logical identity channel, with the same channel attenuation factor for all patterns of count $`k`$. The identity $`e r_1/D=B`$ therefore makes the fraction of that sector retained by the filter at least $`(1-\delta)/(1+\delta)`$.

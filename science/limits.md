@@ -6,10 +6,10 @@ We use the following consequence of the acceptance criterion. The Choi operator 
 
 ## Vacuum loss with a hard excitation cap
 
-Let $`0<\eta<1`$ denote excitation survival, with identical independent loss on all physical carriers. The bosonic model has a vacuum bath, and the qubit model is independent amplitude damping. Suppose the encoder has a hard total-excitation cap $`W<\infty`$. Then every exact accepted receiver instrument satisfies
+Let $`0\lt \eta\lt 1`$ denote excitation survival, with identical independent loss on all physical carriers. The bosonic model has a vacuum bath, and the qubit model is independent amplitude damping. Suppose the encoder has a hard total-excitation cap $`W\lt \infty`$. Then every exact accepted receiver instrument satisfies
 
 ```math
-p\le 1-(1-\eta)^W < 1.
+p\le 1-(1-\eta)^W \lt  1.
 ```
 
 This includes encoders with amplitudes across several excitation sectors and also mixed-state encoders satisfying the same hard cap.
@@ -22,11 +22,11 @@ A_s E_a=(1-\eta)^{|s|/2}|\mathrm{vac}\rangle\langle s|E_a.
 
 For any accepted receiver Kraus operator $`B_b`$, the product $`B_b A_sE_a`$ has rank at most one and must be proportional to $`I_K`$. It must vanish. The chosen row is nonzero, so every $`B_b`$ kills the vacuum. Consequently the acceptance effect is bounded above by $`I-|\mathrm{vac}\rangle\langle\mathrm{vac}|`$.
 
-Loss from occupation $`u`$ to vacuum is accompanied by the environment record $`u`$. Distinct occupations therefore contribute to the vacuum probability incoherently. For encoded state $`\rho`$, that probability is $`\operatorname{tr}[(1-\eta)^{\hat N}\rho]`$, where $`\hat N`$ is total excitation. It is at least $`(1-\eta)^W`$ on the cap. This gives the bound and rules out deterministic exact correction. The endpoint $`\eta=0`$ is a replacement by vacuum, and $`\eta=1`$ is noiseless. $`\square`$
+Loss from occupation $`u`$ to vacuum is accompanied by the environment record $`u`$. Distinct occupations therefore contribute to the vacuum probability incoherently. For encoded state $`\rho`$, that probability is $`\mathrm{tr}[(1-\eta)^{\hat N}\rho]`$, where $`\hat N`$ is total excitation. It is at least $`(1-\eta)^W`$ on the cap. This gives the bound and rules out deterministic exact correction. The endpoint $`\eta=0`$ is a replacement by vacuum, and $`\eta=1`$ is noiseless. $`\square`$
 
 ## Positive thermal noise
 
-For independent bosonic thermal attenuators on finitely many modes, suppose every mode has $`0<\eta<1`$ and bath occupation $`\bar n>0`$. Any exact accepted receiver instrument has $`p=0`$. The argument also allows unequal transmissivities and bath occupations in these ranges. It requires normal physical operations but no hard or mean excitation cap.
+For independent bosonic thermal attenuators on finitely many modes, suppose every mode has $`0\lt \eta\lt 1`$ and bath occupation $`\bar n\gt 0`$. Any exact accepted receiver instrument has $`p=0`$. The argument also allows unequal transmissivities and bath occupations in these ranges. It requires normal physical operations but no hard or mean excitation cap.
 
 Use the thermal state's coherent-state mixture with circular complex Gaussian amplitude of variance $`\bar n`$. With beam-splitter transmissivity $`\eta`$, a coherent bath amplitude $`\beta`$ produces a receiver displacement of amplitude $`\sqrt{1-\eta}\,\beta`$ after vacuum attenuation. Tracing out the bath removes its own displacement. Thus the thermal channel is vacuum attenuation followed by a random displacement $`D(\alpha)`$ with joint density strictly positive on the full phase space. For independent identical modes the complex variance of each component is $`(1-\eta)\bar n`$. See the [Gaussian channel references](../references/RELATED_WORK.md#thermal-noise-and-phase-space-support).
 

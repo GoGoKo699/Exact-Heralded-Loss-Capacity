@@ -7,6 +7,7 @@
 - [Channel and model](science/channel.md): accepted scalar identity, unobserved loss patterns, fixed-excitation dilation and recovery filter.
 - [Gram bound](science/gram-bound.md): Gaussian concentration for the dependent loss columns and one common encoder.
 - [Capacity](science/capacity.md): rates, converse and fixed-composition Gaussian achievability.
+- [Bounded backoff](science/bounded-backoff.md): sharper least-singular-value estimate and averaged filter loss.
 - [Limits](science/limits.md): finite vacuum loss obstruction and zero exact yield with unobserved thermal noise.
 - [Example](science/examples.md): four-mode, three-photon code and exact one-loss filter.
 - [Related work](references/RELATED_WORK.md): ordinary capacities, prior exact coding and resource boundaries.
