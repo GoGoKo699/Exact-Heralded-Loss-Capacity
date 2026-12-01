@@ -1,0 +1,21 @@
+# Exact Heralded Loss Capacity
+
+> Unassisted receiver-heralded exact quantum transmission reaches ordinary capacity for qubit amplitude damping and energy-constrained bosonic vacuum loss.
+
+## Scientific sources
+
+- [Channel and model](science/channel.md): accepted scalar identity, unobserved loss patterns, fixed-excitation dilation and recovery filter.
+- [Gram bound](science/gram-bound.md): Gaussian concentration for the dependent loss columns and one common encoder.
+- [Capacity](science/capacity.md): rates, converse and fixed-composition Gaussian achievability.
+- [Bounded backoff](science/bounded-backoff.md): sharper least-singular-value estimate and averaged filter loss.
+- [Limits](science/limits.md): finite vacuum loss obstruction and zero exact yield with unobserved thermal noise.
+- [Example](science/examples.md): four-mode, three-photon code and exact one-loss filter.
+- [Related work](references/RELATED_WORK.md): ordinary capacities, prior exact coding and resource boundaries.
+
+## Learning and verification
+
+- [Preskill bridge](learning/ANCHOR_BRIDGE.md): the selected source and the channel-to-project notation.
+- [30 milestones](learning/MILESTONES.md): dependency-ordered learning targets and source pointers.
+- [Verification](verification/README.md): what the finite tests do and how to run them.
+
+The receiver alone knows acceptance. The bosonic input is supported on a hard block photon cutoff. The achievable Gaussian coefficient has no all-code optimality claim. The rate theorem allows ideal joint local operations.
