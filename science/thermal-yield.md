@@ -9,7 +9,7 @@ Encode $`k\ge 1`$ logical qubits in an $`[[m,k,d]]`$ stabilizer code. Use two bo
 The accepted map $`\mathcal A`$ takes logical input to logical output, without its success flag. For logical dimension $`K=2^k`$, define
 
 ```math
-p=\operatorname{Tr}\mathcal A(I_K/K),\qquad
+p=\mathrm{Tr}\mathcal A(I_K/K),\qquad
 \epsilon=\frac{\|\mathcal A-p\,\mathrm{id}\|_\diamond}{2p}.
 ```
 
@@ -37,7 +37,7 @@ Use the vacuum attenuator followed by a quantum-limited amplifier, with gain $`G
 The output of each pair is block diagonal in total photon number. Each product Kraus operator of loss followed by gain shifts the pair's total photon number by a definite integer. The block diagonality therefore also holds with an external reference and jointly across all pairs. The zero-photon branch is a vacuum replacement with weight $`c=(1-\tau)/G^2`$. The one-photon branch is
 
 ```math
-\mathcal M_1(\rho)=a\rho+b\,\operatorname{Tr}(\rho)I_2/2,\qquad
+\mathcal M_1(\rho)=a\rho+b\,\mathrm{Tr}(\rho)I_2/2,\qquad
 a=\frac{\tau}{G^3},\qquad
 b=\frac{2(1-\tau)(G-1)}{G^3}.
 ```
@@ -68,7 +68,7 @@ Write its normalized output channel, including the erasure positions and the enc
 
 This inequality charges every output of higher photon number and every nonidentity survivor Pauli, regardless of what the receiver does with those events.
 
-Let $`\Phi`$ be the normalized maximally entangled projector and $`J(\mathcal A)`$ the Choi matrix obtained by applying $`\mathcal A`$ to one half of $`\Phi`$. Its mass off $`\Phi`$ is $`\Delta=\operatorname{Tr}[(I-\Phi)J(\mathcal A)]`$. The Choi difference $`J(\mathcal A)-p\Phi`$ has trace zero, so testing with $`I-\Phi`$ yields $`\epsilon\ge\Delta/p`$.
+Let $`\Phi`$ be the normalized maximally entangled projector and $`J(\mathcal A)`$ the Choi matrix obtained by applying $`\mathcal A`$ to one half of $`\Phi`$. Its mass off $`\Phi`$ is $`\Delta=\mathrm{Tr}[(I-\Phi)J(\mathcal A)]`$. The Choi difference $`J(\mathcal A)-p\Phi`$ has trace zero, so testing with $`I-\Phi`$ yields $`\epsilon\ge\Delta/p`$.
 
 For each $`E`$ choose a minimum logical Pauli with surviving weight $`d(E)`$ and denote its action on the logical qubits by $`L`$. The physical Pauli restriction to $`E`$ disappears on taking the partial trace. Its restriction to surviving qubits therefore acts on $`\mathcal C_E`$ exactly as a logical input conjugation by $`L`$. When $`d(E)\ge 1`$, the channel contains a distinct component of weight $`\ell_E\lambda^{d(E)}`$ with this conjugation. After the receiver the two components have the same Choi trace after extracting their respective weights, since conjugation fixes the maximally mixed input. The two Choi tests for perfect recovery before and after conjugation project onto orthogonal Bell vectors, since $`L`$ is a nontrivial logical Pauli. The clean and conjugated components thus contribute at least $`\lambda^{d(E)}P_E`$ to $`\Delta`$ for $`0\le\lambda\le 1`$. When $`d(E)=0`$, the clean component itself is invariant under logical input conjugation, so its Choi mass on $`\Phi`$ is at most $`P_E/2`$.
 
